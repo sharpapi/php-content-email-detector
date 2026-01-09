@@ -87,19 +87,22 @@ try {
 
 ## Example Response
 ```json
+
 {
-  "data": {
-    "type": "api_job_result",
-    "id": "job-id-here",
-    "attributes": {
-      "status": "success",
-      "type": "content_processing",
-      "result": {
-        "content": "Processed result content here..."
-      }
+    "data": {
+        "type": "api_job_result",
+        "id": "06f4a1ba-b6b1-48b3-b071-807e3d41db4d",
+        "attributes": {
+            "status": "success",
+            "type": "content_detect_emails",
+            "result": [
+                "example@email.com",
+                "lorem.ipsum@email.com"
+            ]
+        }
     }
-  }
 }
+
 ```
 ---
 
