@@ -30,10 +30,14 @@ class EmailDetectorClient extends SharpApiClient
      * @return string Status URL for polling the job result
      * @throws GuzzleException
      * @api
+     *
+     * @deprecated The SharpAPI /content/detect_emails endpoint stops working on 2027-06-16.
      */
     public function detectEmails(
         string $content
     ): string {
+        trigger_error('detectEmails() is deprecated: the SharpAPI /content/detect_emails endpoint stops working on 2027-06-16.', E_USER_DEPRECATED);
+
         $response = $this->makeRequest('POST', '/content/detect_emails', array_filter([
             'content' => $content
         ], fn($v) => $v !== null));
